@@ -12,8 +12,6 @@ Since ADR-0020 (2026-07-28, hub archived 2026-07-30), Libre AI product truth is 
 
 Owner decision of 2026-12-29, proposed as doctrine and not yet merged there: a repository belongs to the [`libre-ai`](https://github.com/libre-ai) organization when it is meant for people other than its author, and it then accepts the fleet rules (license, security channel, review, project card). A repository made for its author alone lives under this account, with no commitment to anyone. The organization never depends on a repository of this account; the reverse is allowed, as for any third party. Visibility is a separate matter: private first, public by decision.
 
-Under that criterion, `pi-harness-challenger` and `square-control` moved from the organization to this account on 2026-12-29.
-
 ## What this repository is
 
 This repository is the **control plane** of the Libre AI forge (control-plane ADR 0047). It governs how work is decided, not what products do:
