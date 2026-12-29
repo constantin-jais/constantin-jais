@@ -6,7 +6,11 @@ Building resilient Rust and TypeScript systems for trustworthy AI, sovereign too
 
 ## Where the product truth lives
 
-Since ADR-0020 (2026-07-28, hub archived 2026-07-30), Libre AI product truth is split across two separated authorities, both multi-repository by design: **[`libre-ai/governance`](https://github.com/libre-ai/governance)** — doctrine, invariants, ADRs, LEXICON, the ecosystem index, the `project.v1` card schema, and the cross-repo fleet gates — and **[`libre-ai/contracts`](https://github.com/libre-ai/contracts)** — the canonical contract authorities (schemas, vectors, catalog, compatibility policy) and the Specification Lock. Each repository's own state (maturity, exposure, evidence) lives in its `project.v1.yaml` card, aggregated by `governance`'s fleet gates. **[`libre-ai/libre-ai`](https://github.com/libre-ai/libre-ai)** is the archived hub the constellation was rebuilt from: read-only, kept for history plus [`ecosystem/migration-index.v1.yaml`](https://github.com/libre-ai/libre-ai/blob/main/ecosystem/migration-index.v1.yaml) (every migrated path to its destination) and [`ecosystem/FORGOTTEN.yaml`](https://github.com/libre-ai/libre-ai/blob/main/ecosystem/FORGOTTEN.yaml) (deliberately retired paths).
+Since ADR-0020 (2026-07-28, hub archived 2026-07-30), Libre AI product truth is split across two separated authorities, both multi-repository by design: **[`libre-ai/project-governance`](https://github.com/libre-ai/project-governance)** — doctrine, invariants, ADRs, LEXICON, the ecosystem index, the `project.v1` card schema, and the cross-repo fleet gates — and **[`libre-ai/schemas-and-contracts`](https://github.com/libre-ai/schemas-and-contracts)** — the canonical contract authorities (schemas, vectors, catalog, compatibility policy) and the Specification Lock. Each repository's own state (maturity, exposure, evidence) lives in its `project.v1.yaml` card, aggregated by the fleet gates of `project-governance`. **[`libre-ai/libre-ai`](https://github.com/libre-ai/libre-ai)** is the archived hub the constellation was rebuilt from: read-only, kept for history plus [`ecosystem/migration-index.v1.yaml`](https://github.com/libre-ai/libre-ai/blob/main/ecosystem/migration-index.v1.yaml) (every migrated path to its destination) and [`ecosystem/FORGOTTEN.yaml`](https://github.com/libre-ai/libre-ai/blob/main/ecosystem/FORGOTTEN.yaml) (deliberately retired paths).
+
+## Personal account or organization
+
+Owner decision of 2026-12-29, proposed as doctrine and not yet merged there: a repository belongs to the [`libre-ai`](https://github.com/libre-ai) organization when it is meant for people other than its author, and it then accepts the fleet rules (license, security channel, review, project card). A repository made for its author alone lives under this account, with no commitment to anyone. The organization never depends on a repository of this account; the reverse is allowed, as for any third party. Visibility is a separate matter: private first, public by decision.
 
 ## What this repository is
 
@@ -19,9 +23,9 @@ This repository is the **control plane** of the Libre AI forge (control-plane AD
 
 It is not a product runtime, and it contains no product specifications: those live in the `contracts` repository under its Specification Lock, with forge doctrine bounded by `governance`'s invariants register ([`docs/decisions/INVARIANTS.md`](https://github.com/libre-ai/governance/blob/main/docs/decisions/INVARIANTS.md)).
 
-## Product portfolio (rebuild in progress)
+## Product portfolio
 
-Seven public products are being rebuilt from locked contracts: **Radar, Notebook, AI Practices, Sessions, Boussole Politique, Spec Studio, and Model Policy**. None is released yet — the transformation is gated (G0 freeze and G1 specification lock are complete; G2 canonical foundations is in progress). Status and evidence: [`STATUS.md`](https://github.com/libre-ai/libre-ai/blob/main/STATUS.md).
+This page no longer lists products: a list kept here goes stale. The portfolio is the file [`ecosystem/portfolio.v1.json`](https://github.com/libre-ai/project-governance/blob/HEAD/ecosystem/portfolio.v1.json) of `project-governance`, and the catalogue is the [organization profile](https://github.com/libre-ai). No product has a published release yet.
 
 ## Historical topology (frozen)
 
